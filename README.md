@@ -1,0 +1,1 @@
+# dotnet-rabbit-mq-revision
