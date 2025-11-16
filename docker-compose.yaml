@@ -1,0 +1,10 @@
+services:
+  rabbitmq:
+    image: rabbitmq:3.12-management
+    container_name: rabbitmq
+    ports:
+      - "5672:5672"    # Porta AMQP (usada pelo .NET)
+      - "8080:15672"   # Painel web em http://localhost:8080
+    environment:
+      RABBITMQ_DEFAULT_USER: guest
+      RABBITMQ_DEFAULT_PASS: guest
